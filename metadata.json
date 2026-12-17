@@ -1,0 +1,6 @@
+{
+  "name": "SILENT PROTOCOL — 전술 잠입 작전",
+  "description": "시간을 정지시키고 3인 요원의 동시 암살 경로를 설계하는 다크 누아르 2D 전술 스텔스 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
